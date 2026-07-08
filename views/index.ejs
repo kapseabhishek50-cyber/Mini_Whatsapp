@@ -19,6 +19,9 @@
                 <b>Message :</b><%= chat.msg %>
                 <form method="GET" action="/chats/<%= chat.id %>/edit">
                     <button>Edit</button>
+                </form><br>
+                <form method="POST" action="/chats/<%= chat.id %>?_method=DELETE">
+                    <button>Delete</button>
                 </form>
             </div>
             <p><b>Received by:</b> <i><%= chat.to %></i></p>
